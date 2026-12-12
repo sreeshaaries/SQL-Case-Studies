@@ -61,10 +61,6 @@ Note that the Pizza Runner schema drops and recreates the `pizza_runner` databas
 - **Ingredient optimisation:** standard recipes, common extras and exclusions, ingredient totals
 - **Pricing and ratings:** revenue, runner costs, profit and a new `runner_ratings` table
 
-**Data cleaning**
-
-The views `customer_orders_clean` and `runner_orders_clean` convert blank and `'null'` strings to real `NULL` values and strip units from distance and duration.
-
 **Key insights**
 
 - 14 pizzas were ordered across 10 orders, and 12 were delivered.
@@ -83,7 +79,3 @@ The views `customer_orders_clean` and `runner_orders_clean` convert blank and `'
 - String functions (`FIND_IN_SET`, `GROUP_CONCAT`, `REPLACE`)
 - Data cleaning and schema design
 - Business KPI calculation
-
-## 🙏 Credits
-
-Case studies from Danny Ma’s [8 Week SQL Challenge](https://8weeksqlchallenge.com).
